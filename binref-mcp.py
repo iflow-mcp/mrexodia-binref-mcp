@@ -26,7 +26,7 @@ def binref_cmd(command: str) -> str:
         return f"Error: {e.stderr}"
 
 
-if __name__ == "__main__":
+def main():
     parser = argparse.ArgumentParser(description="MCP Example Server")
     parser.add_argument(
         "--transport",
@@ -48,3 +48,7 @@ if __name__ == "__main__":
         except (KeyboardInterrupt, EOFError):
             print("\n\nStopping server...")
             mcp.stop()
+
+
+if __name__ == "__main__":
+    main()

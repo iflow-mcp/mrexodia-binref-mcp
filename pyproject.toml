@@ -1,5 +1,5 @@
 [project]
-name = "binref-mcp"
+name = "iflow-mcp_mrexodia_binref-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,3 +8,13 @@ dependencies = [
     "binary-refinery[extended]>=0.9.12",
     "zeromcp>=1.3.0",
 ]
+
+[project.scripts]
+binref-mcp = "binref-mcp:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
